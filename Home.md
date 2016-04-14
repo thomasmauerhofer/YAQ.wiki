@@ -1,1 +1,1 @@
-Welcome to the software2016 wiki!
+Welcome to the YAQ wiki!

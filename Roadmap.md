@@ -22,6 +22,7 @@
   - Questioneditor
   - Catalog import/export
   - Chromecast support
+  - Final Questions
 
 
 # Future Improvements and Features:

@@ -17,12 +17,14 @@
   - Advanced Settings
   - Profile
   - Questionnaire builder
+  - Basic Chromecast Support
 
 2. Iteration
   - Questioneditor
   - Catalog import/export
   - Chromecast support
   - Final Questions
+  - Advanced Chromecast Support
 
 
 # Future Improvements and Features:

@@ -22,7 +22,6 @@
 2. Iteration
   - Questioneditor
   - Catalog import/export
-  - Chromecast support
   - Final Questions
   - Advanced Chromecast Support
 
